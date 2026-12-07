@@ -13,7 +13,8 @@ import { API_URL, apiRequest } from "./base_api";
  *   пользователь; сервер проверяет диапазон (минимум 1 USD, максимума нет).
  * @returns {Promise<{ public_id: string, order_id: string, invoice_id: string,
  *   amount: number, currency: string, description: string, email: string,
- *   culture: string }>}
+ *   culture: string, receipt: Object, data: Object }>} data — данные онлайн-чека
+ *   для widget.pay (options.data).
  */
 export async function registerOlympiad({ full_name, email, phone, olympiad, language, amount }) {
   const res = await fetch(`${API_URL}/olympiad/register`, {

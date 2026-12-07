@@ -335,6 +335,8 @@ export default function OlympiadRegister() {
           invoiceId: pay.invoice_id,
           email: pay.email,
           skin: 'mini',
+          // Данные онлайн-чека (касса): собираются на бэкенде, чек формируется при оплате.
+          ...(pay.data ? { data: pay.data } : {}),
         },
         {
           onSuccess: () => {
