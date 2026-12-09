@@ -193,6 +193,14 @@ const representativesData = [
     email: "admin@liberated.school",
     phone: "+37444069198",
   },
+  {
+    id: 24,
+    country: "Azerbaijan",
+    name: "",
+    role: "APEX EC",
+    email: "info@apexec.az",
+    phone: "+994707601502, +994707601501",
+  },
 ];
 
 // Automatically sort by country name alphabetically
