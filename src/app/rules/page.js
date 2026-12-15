@@ -81,26 +81,10 @@ Participation is possible individually or through schools, studios, and clubs.`,
     id: 6,
     title: { en: '🎨 Olympiad Theme', ru: '🎨 Тема олимпиады' },
     content: {
-      en: `Theme for the Finals in South Africa
-A Glimpse into Tomorrow (Window to the Future)
-Unleash your imagination and present a visual forecast of the world 100 years from now—ranging from high-tech civilizations to new forms of harmony between humanity and nature.
-
-Theme for the Finals in England
-Reflections
-Explore the world through the play of light, distortions in water and mirrors, or the otherwise hidden essence of familiar things through metaphorical imagery.
-
-Theme for the Finals in Greece
+      en: `Theme for the Finals in Greece
 Rhythms of the City
 Capture the pulse and energy of a modern metropolis through the dynamics of movement, the contrast of neon lights, or the unique atmosphere of everyday urban life.`,
-      ru: `Тема финала в Южной Африке
-Взгляд в завтрашний день (Окно в будущее)
-Дайте волю воображению и представьте визуальный прогноз мира через 100 лет — от высокотехнологичных цивилизаций до новых форм гармонии между человеком и природой.
-
-Тема финала в Англии
-Отражения
-Исследуйте мир через игру света, искажения в воде и зеркалах или скрытую суть привычных вещей через метафорические образы.
-
-Тема финала в Греции
+      ru: `Тема финала в Греции
 Ритмы города
 Передайте пульс и энергию современного мегаполиса через динамику движения, контраст неоновых огней или уникальную атмосферу городской повседневности.`,
     },

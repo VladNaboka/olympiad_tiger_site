@@ -24,8 +24,6 @@ const T = {
       { name: 'Category 4 (11-12 grade)', p1: '1st place – Laptop', p2: '2nd place – iPad', p3: '3rd place – apple watch' },
     ],
     artLocations: [
-      { place: 'Cape Town, South Africa 25 OCT – 1 NOV 2026', file: '/files_download/ART SA 2026.pdf' },
-      { place: 'Epsom, England 2 – 9 APR 2027', file: '/files_download/ART UK 2027.pdf' },
       { place: 'Athens, Greece 1 – 7 AUG 2027', file: '/files_download/ART Greece 2027.pdf' },
     ],
     artCats: [
@@ -51,8 +49,6 @@ const T = {
       { name: 'Категория 4 (11-12 класс)', p1: '1 место – Ноутбук', p2: '2 место – iPad', p3: '3 место – Apple Watch' },
     ],
     artLocations: [
-      { place: 'Кейптаун, ЮАР, 25 окт. – 1 нояб. 2026', file: '/files_download/ART SA 2026.pdf' },
-      { place: 'Эпсом, Англия, 2 – 9 апр. 2027', file: '/files_download/ART UK 2027.pdf' },
       { place: 'Афины, Греция, 1 – 7 авг. 2027', file: '/files_download/ART Greece 2027.pdf' },
     ],
     artCats: [
@@ -162,47 +158,17 @@ export default function News() {
 
           <p className="text-xl font-bold mb-6">{t.finalDates}</p>
 
-          {/* 3 columns: flag + dates + brochure each */}
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-10">
-
-            {/* South Africa */}
-            <div className="flex flex-col items-center text-center">
-              <div className="relative w-48 h-32 mb-4">
-                <Image src="/image/ЮАР.png" alt="South Africa" fill className="object-contain" />
-              </div>
-              <p className="text-lg text-gray-800">{t.artLocations[0].place}</p>
-              <a
-                href={t.artLocations[0].file}
-                download
-                className="inline-flex items-center gap-2 text-green-700 font-bold text-lg hover:text-green-900 mt-2"
-              >
-                {t.download}
-              </a>
-            </div>
-
-            {/* England */}
-            <div className="flex flex-col items-center text-center">
-              <div className="relative w-48 h-32 mb-4">
-                <Image src="/image/Великобритания.png" alt="Great Britain" fill className="object-contain" />
-              </div>
-              <p className="text-lg text-gray-800">{t.artLocations[1].place}</p>
-              <a
-                href={t.artLocations[1].file}
-                download
-                className="inline-flex items-center gap-2 text-green-700 font-bold text-lg hover:text-green-900 mt-2"
-              >
-                {t.download}
-              </a>
-            </div>
+          {/* Flag + dates + brochure */}
+          <div className="flex justify-center mb-10">
 
             {/* Greece */}
             <div className="flex flex-col items-center text-center">
               <div className="relative w-48 h-32 mb-4">
                 <Image src="/image/Греция.png" alt="Greece" fill className="object-contain" />
               </div>
-              <p className="text-lg text-gray-800">{t.artLocations[2].place}</p>
+              <p className="text-lg text-gray-800">{t.artLocations[0].place}</p>
               <a
-                href={t.artLocations[2].file}
+                href={t.artLocations[0].file}
                 download
                 className="inline-flex items-center gap-2 text-green-700 font-bold text-lg hover:text-green-900 mt-2"
               >
