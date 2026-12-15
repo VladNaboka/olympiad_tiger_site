@@ -162,14 +162,6 @@ const representativesData = [
     phone: "+237657385562",
   },
   {
-    id: 20,
-    country: "Turkey",
-    name: "Fatma Ince",
-    role: "YELS International Education and Consultancy",
-    email: "info@yelsdanismanlik.com",
-    phone: "+905365516820",
-  },
-  {
     id: 21,
     country: "Uganda",
     name: "Dr. Noah Migudo Winja",
