@@ -105,6 +105,14 @@ const representativesData = [
     email: "",
     phone: "+855 96 273 7666",
   },
+  {
+    id: 27,
+    country: "Estonia",
+    name: "Fatma İnce",
+    role: "Founder & President, Sihtasutus Lumora Foundation",
+    email: "foundation@thelumora.org",
+    phone: "+372 5592 5202",
+  },
 ];
 
 // Automatically sort by country name alphabetically
